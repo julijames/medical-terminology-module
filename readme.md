@@ -3,9 +3,6 @@
 ## Project Overview
 An interactive web-based learning module introducing basic medical terminology for healthcare students.
 
-## Learning Objectives
-[Copy your learning objectives here]
-
 ## Technologies Used
 - HTML5
 - CSS3
@@ -31,8 +28,7 @@ An interactive web-based learning module introducing basic medical terminology f
 - Integrate with LMS
 
 ## Credits
-Created by [Your Name] for UNT Health Science Center  
-Date: [Today's Date]
+Created by Juli James
 
 ## License
 Educational use only
