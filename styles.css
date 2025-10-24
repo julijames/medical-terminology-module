@@ -1,0 +1,585 @@
+/* RESET AND BASE STYLES */
+
+/*Reset default brower styling*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Base Body Styling*/
+body {
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/*Make images responsive (for when adding images later)*/
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/*Main content container*/
+main {
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 20px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 {
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/*Better reading experience*/
+main p {
+    font-size: 1.05rem;
+}
+
+/* HEADER STYLES */
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+header .subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.95;
+    margin: 0;
+}
+
+/* Responsive header for mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 30px 15px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header .subtitle {
+        font-size: 1rem;
+    }
+}
+
+/* GENERAL SECTION STYLES */
+
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    color: #667eea;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #667eea;
+}
+
+section h3 {
+    color: #555;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: #444;
+}
+
+section ul {
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+section li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* LEARNING OBJECTIVES SECTION */
+
+.objectives {
+    background: linear-gradient(to right, #f8f9fa 0%, #e9ecef 100%);
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.objectives h2 {
+    color: #667eea;
+    margin-top: 0;
+}
+
+.objectives p {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.objectives ul {
+    list-style-type: none;
+    margin-left: 0;
+}
+
+.objectives li {
+    padding-left: 35px;
+    position: relative;
+    margin-bottom: 12px;
+}
+
+/* Custom checkmark bullets */
+.objectives li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.3rem;
+    top: -2px;
+}
+
+/* INTRODUCTION SECTION */
+
+.introduction {
+    background-color: #fff9e6;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+    margin-bottom: 30px;
+}
+
+.introduction h2 {
+    color: #d97706;
+    border-bottom-color: #fbbf24;
+}
+
+.introduction p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* TERM CARD STYLING */
+
+.term-card {
+    background-color: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 35px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect - card lifts slightly */
+.term-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+/* Term name (h2) styling */
+.term-card h2 {
+    color: #764ba2;
+    border-bottom-color: #764ba2;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Subsection headings (Definition, Word Breakdown, Example) */
+.term-card h3 {
+    color: #667eea;
+    font-size: 1.2rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    padding-left: 10px;
+    border-left: 3px solid #667eea;
+}
+
+/* First h3 in each card (usually "Definition") */
+.term-card h3:first-of-type {
+    margin-top: 15px;
+}
+
+/* Emphasize word parts in breakdown */
+.term-card strong {
+    color: #667eea;
+    font-weight: 600;
+}
+
+/* Style the word breakdown paragraphs */
+.term-card p {
+    padding-left: 10px;
+}
+
+/* Add some breathing room */
+.term-card p:last-child {
+    margin-bottom: 0;
+}
+
+/* 
+   QUIZ SECTION STYLES
+*/
+
+.quiz {
+    background: linear-gradient(135deg, #fff9e6 0%, #fef3c7 100%);
+    padding: 35px;
+    border-radius: 12px;
+    border: 2px solid #fbbf24;
+    margin-top: 50px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+.quiz > h2 {
+    color: #d97706;
+    border-bottom: 3px solid #fbbf24;
+    margin-bottom: 15px;
+}
+
+.quiz > p {
+    font-size: 1.1rem;
+    color: #92400e;
+    margin-bottom: 30px;
+}
+
+/* 
+   INDIVIDUAL QUIZ QUESTIONS
+*/
+
+.quiz-question {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.quiz-question h3 {
+    color: #1f2937;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border: none;
+    padding: 0;
+}
+
+.quiz-question > p {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #374151;
+    line-height: 1.7;
+}
+
+/* 
+   QUIZ OPTIONS (RADIO BUTTONS & LABELS)
+*/
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quiz-options label {
+    display: flex;
+    align-items: center;
+    padding: 16px 20px;
+    background-color: #f9fafb;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.05rem;
+}
+
+/* Hover effect on answer options */
+.quiz-options label:hover {
+    background-color: #eff6ff;
+    border-color: #667eea;
+    transform: translateX(5px);
+}
+
+/* When radio button is selected */
+.quiz-options input[type="radio"]:checked + label,
+.quiz-options label:has(input[type="radio"]:checked) {
+    background-color: #dbeafe;
+    border-color: #667eea;
+    font-weight: 600;
+}
+
+/* Style the radio buttons themselves */
+.quiz-options input[type="radio"] {
+    margin-right: 15px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #667eea;
+}
+
+/* 
+   SUBMIT BUTTON
+*/
+
+.submit-button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 16px 48px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(102, 126, 234, 0.3);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(102, 126, 234, 0.4);
+}
+
+.submit-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(102, 126, 234, 0.3);
+}
+
+/* 
+   QUIZ RESULTS (Hidden by default)
+*/
+
+.quiz-results {
+    margin-top: 30px;
+    padding: 30px;
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    border: 2px solid #28a745;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-results h3 {
+    color: #155724;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.quiz-results p {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #155724;
+    margin: 0;
+}
+
+.quiz-results #score {
+    color: #28a745;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* 
+   FOOTER STYLES
+*/
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+    color: #e2e8f0;
+    border-radius: 8px;
+    margin-top: 50px;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+}
+
+footer p:first-child {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* 
+   RESPONSIVE DESIGN FOR MOBILE & TABLETS
+*/
+
+/* Tablets and smaller */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    main {
+        padding: 25px;
+    }
+    
+    header {
+        padding: 30px 20px;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header .subtitle {
+        font-size: 1rem;
+    }
+    
+    .objectives {
+        padding: 20px;
+    }
+    
+    .term-card {
+        padding: 25px;
+    }
+    
+    .term-card h2 {
+        font-size: 1.6rem;
+    }
+    
+    .quiz {
+        padding: 20px;
+    }
+    
+    .quiz-question {
+        padding: 18px;
+    }
+    
+    .quiz-options label {
+        padding: 12px 15px;
+        font-size: 1rem;
+    }
+    
+    .submit-button {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1rem;
+    }
+    
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+    
+    header .subtitle {
+        font-size: 0.9rem;
+    }
+    
+    .term-card {
+        padding: 20px;
+    }
+    
+    .term-card h2 {
+        font-size: 1.4rem;
+    }
+    
+    .quiz-question h3 {
+        font-size: 1rem;
+    }
+    
+    .quiz-question > p {
+        font-size: 1rem;
+    }
+}
+
+/* 
+   ACCESSIBILITY & POLISH
+*/
+
+/* Focus styles for keyboard navigation */
+a:focus,
+button:focus,
+input:focus {
+    outline: 3px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* Better focus for radio buttons */
+.quiz-options input[type="radio"]:focus {
+    outline: 3px solid #667eea;
+    outline-offset: 3px;
+}
+
+/* Smooth scrolling for the whole page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Print styles (bonus!) */
+@media print {
+    body {
+        background-color: white;
+        padding: 0;
+    }
+    
+    main {
+        box-shadow: none;
+        padding: 0;
+    }
+    
+    header {
+        background: none;
+        color: black;
+    }
+    
+    .quiz-results {
+        display: block !important;
+    }
+}
